@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Secção Científica</title>
+<link rel="icon" type="image/jpg" href="log2.jpg">
+
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <img src="log.png" alt="Logo">
+    </div>
+
+    <nav class="menu-desktop">
+      <div class="aa">
+        <a href="index.html"  >Início</a>
+
+        <!-- Menu dropdown Sobre -->
+<div class="dropdown">
+  <a href="sobre.html" class="dropbtn">Sobre ▾</a>
+  <div class="dropdown-content">
+    <a href="sobre.html#quem-somos">Quem Somos</a>
+    <a href="sobre.html#missao">Missão</a>
+    <a href="sobre.html#visao">Visão</a>
+  </div>
+</div>
+
+
+        <!-- Menu dropdown Curso -->
+<div class="dropdown">
+  <a href="#curso" class="dropbtn">Curso ▾</a>
+  <div class="dropdown-content">
+    <a href="cursos.html#online">Cursos Online</a>
+    <a href="cursos.html#presenciais">Cursos Presenciais</a>
+    <a href="cursos.html#inscricoes">Inscrições</a>
+  </div>
+</div>
+
+        
+<div class="dropdown">
+  <a href="#servicos" class="dropbtn">Serviços ▾</a>
+  <div class="dropdown-content">
+
+    <!-- Consultoria e Gestão -->
+    <div class="dropdown-sub">
+      <a href="#consultoria">Consultoria e Gestão ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Consultoria empresarial</a>
+        <a href="#">Gestão de projectos</a>
+        <a href="#">Gestão de empresas</a>
+      </div>
+    </div>
+
+    <!-- Governança e Conformidade -->
+    <div class="dropdown-sub">
+      <a href="#governanca">Governança e Conformidade ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Compliance</a>
+        <a href="#">Corporate e Governance</a>
+        <a href="#">Fiscalidade</a>
+      </div>
+    </div>
+
+    <!-- Formação e Capacitação -->
+    <div class="dropdown-sub">
+      <a href="#formacao">Formação e Capacitação ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Formação profissional</a>
+        <a href="#">Cursos avançados de extensão universitária</a>
+      </div>
+    </div>
+
+    <!-- Produção Acadêmica e Jurídica -->
+    <div class="dropdown-sub">
+      <a href="#academica">Produção Acadêmica e Jurídica ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Artigos científicos</a>
+        <a href="#">Práticas processuais civis</a>
+        <a href="#">Processos administrativos</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+        <!-- Menu dropdown Notícias -->
+        <div class="dropdown">
+          <a href="#noticias" class="dropbtn">Notícias ▾</a>
+          <div class="dropdown-content">
+            <a href="noticia.html#ultimas">Últimas</a>
+            <a href="noticia.html#eventos">Eventos</a>
+            <a href="noticia.html#artigos">Artigos</a>
+          </div>
+        </div>
+
+        <a href="contacto.html">Contacto</a>
+      </div>
+
+      <div class="barra-pesquisa">
+        <input type="text" id="pesquisa" placeholder="Pesquisar...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <a href="login.html" class="btn-participe">Iniciar sessão</a>
+    </nav>
+
+
+
+        <div class="menu-icon">☰</div>
+    </div>
+    <nav class="menu-mobile">
+         <a href="index.html">Início</a>
+
+
+
+        <!-- Menu dropdown Sobre -->
+<div class="dropdown">
+  <a href="sobre.html" class="dropbtn">Sobre ▾</a>
+  <div class="dropdown-content">
+    <a href="sobre.html#quem-somos">Quem Somos</a>
+    <a href="sobre.html#missao">Missão</a>
+    <a href="sobre.html#visao">Visão</a>
+  </div>
+</div>
+
+
+        <!-- Menu dropdown Curso -->
+<div class="dropdown">
+  <a href="#curso" class="dropbtn">Curso ▾</a>
+  <div class="dropdown-content">
+    <a href="cursos.html#online">Cursos Online</a>
+    <a href="cursos.html#presenciais">Cursos Presenciais</a>
+    <a href="cursos.html#inscricoes">Inscrições</a>
+  </div>
+</div>
+
+<div class="dropdown">
+  <a href="#servicos" class="dropbtn">Serviços ▾</a>
+  <div class="dropdown-content">
+
+    <!-- Consultoria e Gestão -->
+    <div class="dropdown-sub">
+      <a href="#consultoria">Consultoria e Gestão ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Consultoria empresarial</a>
+        <a href="#">Gestão de projectos</a>
+        <a href="#">Gestão de empresas</a>
+      </div>
+    </div>
+
+    <!-- Governança e Conformidade -->
+    <div class="dropdown-sub">
+      <a href="#governanca">Governança e Conformidade ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Compliance</a>
+        <a href="#">Corporate e Governance</a>
+        <a href="#">Fiscalidade</a>
+      </div>
+    </div>
+
+    <!-- Formação e Capacitação -->
+    <div class="dropdown-sub">
+      <a href="#formacao">Formação e Capacitação ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Formação profissional</a>
+        <a href="#">Cursos avançados de extensão universitária</a>
+      </div>
+    </div>
+
+    <!-- Produção Acadêmica e Jurídica -->
+    <div class="dropdown-sub">
+      <a href="#academica">Produção Acadêmica e Jurídica ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Artigos científicos</a>
+        <a href="#">Práticas processuais civis</a>
+        <a href="#">Processos administrativos</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+        <!-- Menu dropdown Notícias -->
+        <div class="dropdown">
+          <a href="#noticias" class="dropbtn">Notícias ▾</a>
+          <div class="dropdown-content">
+            <a href="noticia.html#ultimas">Últimas</a>
+            <a href="noticia.html#eventos">Eventos</a>
+            <a href="noticia.html#artigos">Artigos</a>
+          </div>
+        </div>
+        <a href="contacto.html">Contacto</a>
+      </div>
+
+      <div class="barra-pesquisa">
+        <input type="text" id="pesquisa" placeholder="Pesquisar...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <a href="login.html" class="btn-participe">Iniciar sessão</a>
+    </nav>
+    </div>
+</header>
+
+
+<div class="capa" id="inicio">
+  <div class="conteudo">
+<h1>SECÇÃO CIENTÍFICA – <span class="destaque-laranja">PRESTAÇÕES DE SERVIÇOS, LDA</span></h1>
+<p>
+  Prestação de serviços e formação avançada em Angola.<br>
+  Consultoria, gestão de projetos, compliance, corporate governance e cursos especializados.
+</p><br>
+    <a href="cadastro_morador.html" class="btn">Saber mais</a>
+  </div>
+</div>
+
+
+
+<script>
+// Lista de imagens do fundo
+const imagens = ["capa1.jpg ","capa.jpg", "capa1.jpg","capa4.jpg","capa3.jpg"]; // adicione quantas quiser
+let index = 0;
+
+function mudarFundo() {
+  const capa = document.querySelector(".capa");
+  capa.style.backgroundImage = `url(${imagens[index]})`;
+  index = (index + 1) % imagens.length;
+}
+
+// Troca a cada 5 segundos
+mudarFundo();
+setInterval(mudarFundo, 5000);
+</script>
+<br><br>
+
+    <div class="titulo">
+  <h2 >
+    Nossos <span class="destaque-laranja">Cursos Avançados</span>
+  </h2>
+  <p class="p">
+    Formação de excelência para profissionais que querem ir além.
+  </p>
+</div>
+
+<div class="container-cursos" id="cursos">
+  
+  <div class="cursos">
+    <div class="curso-card">
+      <div class="icon"><i class="fas fa-balance-scale"></i></div>
+      <h3>Compliance & Fiscalidade</h3>
+      <p>
+        Capacitação em conformidade legal, regulatória e tributária para empresas e profissionais.
+      </p>
+    </div>
+
+    <div class="curso-card">
+      <div class="icon"><i class="fas fa-project-diagram"></i></div>
+      <h3>Gestão de Projetos</h3>
+      <p>
+        Técnicas modernas de gestão para planejar, executar e avaliar projetos com excelência.
+      </p>
+    </div>
+
+    <div class="curso-card">
+      <div class="icon"><i class="fas fa-users-cog"></i></div>
+      <h3>Corporate Governance</h3>
+      <p>
+        Formação sobre boas práticas de governança corporativa e liderança organizacional.
+      </p>
+    </div>
+
+    <div class="curso-card">
+      <div class="icon"><i class="fas fa-gavel"></i></div>
+      <h3>Práticas Processuais</h3>
+      <p>
+        Estudos aplicados em processos civis, administrativos e simulações de tribunais.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="titulo1"><br>
+   <h2>
+    Secção Científica – <span class="destaque-laranja">Prestações de Serviços, Lda</span>
+  </h2><br>
+</div>
+ 
+
+<div class="container1" id="sobre">   
+
+
+  <div class="cards">
+      <div class="card">
+          <div class="icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Quem Somos</h3>
+          <p>
+            A Secção Científica – Prestações de Serviços, Lda é uma sociedade comercial angolana 
+            especializada em consultoria, formação e serviços empresariais.  
+            Atuamos com foco em inovação, qualidade e impacto positivo para empresas, instituições e profissionais.            
+          </p>
+      </div>
+
+      <div class="card">
+          <div class="icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Missão</h3>
+          <p>
+            Proporcionar formações avançadas e serviços de excelência, capacitando profissionais e organizações 
+            para atingirem o máximo desempenho, através de metodologias inovadoras e práticas.            
+          </p>
+      </div>
+
+      <div class="card">
+          <div class="icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Visão</h3>
+          <p>
+            Ser reconhecida como uma referência nacional e internacional na prestação de serviços e formação profissional, 
+            contribuindo para o desenvolvimento sustentável das empresas e da sociedade.            
+          </p>
+      </div>
+  </div>
+</div>
+<br><br><br><br><br>
+<div class="titulo2"><br>
+ 
+</div>
+ 
+<div class="container-noticias" id="noticias">
+  <h2>Últimas <span class="destaque-laranja">Notícias</span></h2>
+  <p>Fique atualizado com as novidades e eventos da Secção Científica.</p>
+
+  <div class="noticias-grid">
+    <div class="noticia-card">
+      <img src="noticia1.jpg" alt="Imagem Notícia 1">
+      <h3>Seminário sobre Compliance</h3>
+      <p>
+        A Secção Científica realizou um seminário com especialistas em conformidade
+        legal e fiscal, reunindo profissionais de diversas áreas.
+      </p>
+      <a href="#" class="btn-leia-mais">Leia mais</a>
+    </div>
+
+    <div class="noticia-card">
+      <img src="noticia2.jpg" alt="Imagem Notícia 2">
+      <h3>Formação em Corporate Governance</h3>
+      <p>
+        Curso avançado de governança corporativa foi concluído com a participação
+        de gestores de grandes instituições angolanas.
+      </p>
+      <a href="#" class="btn-leia-mais">Leia mais</a>
+    </div>
+
+    <div class="noticia-card">
+      <img src="noticia3.jpg" alt="Imagem Notícia 3">
+      <h3>Tribunal Simulado</h3>
+      <p>
+        Estudantes e profissionais participaram de uma prática simulada em
+        processos administrativos e civis, com grande adesão.
+      </p>
+      <a href="#" class="btn-leia-mais">Leia mais</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- rodape -->
+<!-- rodape -->
+<!-- Rodapé -->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Identificação -->
+    <div class="footer-col">
+      <h3>SECÇÃO CIENTÍFICA – PRESTAÇÕES DE SERVIÇOS, LDA</h3>
+      <p>
+        Luanda, Município de Talatona, Distrito Urbano de Benfica,<br>
+        Bairro Zona Verde III, Rua 64, casa s/nº
+      </p>
+     
+    </div>
+
+    <!-- Serviços -->
+    <div class="footer-col">
+      <h4><i class="fas fa-briefcase"></i> Serviços</h4>
+      <ul>
+        <li>Compliance</li>
+        <li>Consultoria Empresarial</li>
+        <li>Corporate & Governance</li>
+        <li>Gestão de Projetos</li>
+        <li>Fiscalidade</li>
+        <li>Gestão de Empresas</li>
+      </ul>
+    </div>
+
+    <!-- Cursos -->
+    <div class="footer-col">
+      <h4><i class="fas fa-graduation-cap"></i> Cursos Avançados</h4>
+      <ul>
+        <li>Conciliação & Mediação</li>
+        <li>Arbitragem</li>
+        <li>Práticas Processuais</li>
+        <li>Processos Administrativos</li>
+        <li>Tribunal Simulado</li>
+      </ul>
+    </div>
+
+    <!-- Contactos -->
+    <div class="footer-col">
+      <h4><i class="fas fa-address-book"></i> Contactos</h4>
+      <p><i class="fas fa-phone-alt"></i> +244 931 475 308</p>
+      <p><i class="fas fa-phone-alt"></i> +244 976 207 433</p>
+      <p><i class="fas fa-envelope"></i> 
+        <a href="mailto:seccaocientifica21@gmail.com">seccaocientifica21@gmail.com</a>
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/244931475308"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>2025 Secção Científica</p>
+  </div>
+</footer>
+
+
+
+<!-- Ícones Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script>
+// Ativar animação quando a seção entra na viewport
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting) {
+            entry.target.querySelector('h2').classList.add('show');
+            entry.target.querySelector('.education-grid').classList.add('show');
+        }
+    });
+}, { threshold: 0.3 });
+
+observer.observe(document.getElementById('residuos-section'));
+</script>
+<script>
+// Abrir/fechar menu no mobile
+document.querySelector(".menu-icon").addEventListener("click", function () {
+    document.querySelector(".menu-mobile").classList.toggle("active");
+});
+
+// Fechar menu automaticamente ao mudar para desktop
+window.addEventListener("resize", function () {
+    if (window.innerWidth > 768) {
+        document.querySelector(".menu-mobile").classList.remove("active");
+    }
+});
+
+// Filtro de pesquisa (desktop e mobile)
+function filtrar(filtro) {
+    let conteudos = document.querySelectorAll(".conteudo");
+    conteudos.forEach(function (item) {
+        if (item.textContent.toLowerCase().includes(filtro)) {
+            item.style.display = "";
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+
+document.getElementById("pesquisa").addEventListener("input", function () {
+    filtrar(this.value.toLowerCase());
+});
+document.getElementById("pesquisa-mobile").addEventListener("input", function () {
+    filtrar(this.value.toLowerCase());
+});
+
+
+
+
+
+// Botão ☰ abre/fecha menu mobile
+const menuIcon = document.getElementById("menu-icon");
+const menuMobile = document.getElementById("menu-mobile");
+
+menuIcon.addEventListener("click", () => {
+  menuMobile.classList.toggle("active");
+});
+
+// Dropdown mobile (Sobre, Curso, Notícias)
+document.querySelectorAll(".menu-mobile .dropbtn").forEach(btn => {
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
+    const dropdown = btn.nextElementSibling;
+    dropdown.classList.toggle("show");
+  });
+});
+
+</script>
+
+</body>
+</html>

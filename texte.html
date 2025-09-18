@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>/* Estilo geral *//* Botão principal */
+.dropbtn {
+  background: linear-gradient(135deg, #228B22, #006400);
+  color: white;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  display: block;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dropbtn:hover {
+  background: linear-gradient(135deg, #32CD32, #228B22);
+  transform: scale(1.03);
+}
+
+/* Container do dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Conteúdo do dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 240px;
+  border-radius: 8px;
+  padding: 8px 0;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+/* Itens principais */
+.dropdown-content > .dropdown-sub > a {
+  color: #333;
+  font-weight: 500;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.dropdown-content > .dropdown-sub > a:hover {
+  background-color: #e6f7e6;
+  color: #006400;
+}
+
+/* Mostrar menu ao passar o mouse */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Submenus */
+.dropdown-sub {
+  position: relative;
+}
+
+.dropdown-sub-content {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%; /* aparece à direita */
+  background-color: #fff;
+  min-width: 220px;
+  border-radius: 8px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  padding: 8px 0;
+}
+
+.dropdown-sub-content a {
+  color: #444;
+  padding: 10px 16px;
+  text-decoration: none;
+  display: block;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.dropdown-sub-content a:hover {
+  background-color: #f0fff0;
+  color: #228B22;
+}
+
+/* Mostrar submenu ao passar o mouse */
+.dropdown-sub:hover .dropdown-sub-content {
+  display: block;
+}
+
+</style>
+</head>
+<body>
+   <!-- Menu Serviços -->
+<div class="dropdown">
+  <a href="#servicos" class="dropbtn">Serviços ▾</a>
+  <div class="dropdown-content">
+
+    <!-- Consultoria e Gestão -->
+    <div class="dropdown-sub">
+      <a href="#consultoria">Consultoria e Gestão ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Consultoria empresarial</a>
+        <a href="#">Gestão de projectos</a>
+        <a href="#">Gestão de empresas</a>
+      </div>
+    </div>
+
+    <!-- Governança e Conformidade -->
+    <div class="dropdown-sub">
+      <a href="#governanca">Governança e Conformidade ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Compliance</a>
+        <a href="#">Corporate e Governance</a>
+        <a href="#">Fiscalidade</a>
+      </div>
+    </div>
+
+    <!-- Formação e Capacitação -->
+    <div class="dropdown-sub">
+      <a href="#formacao">Formação e Capacitação ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Formação profissional</a>
+        <a href="#">Cursos avançados de extensão universitária</a>
+      </div>
+    </div>
+
+    <!-- Produção Acadêmica e Jurídica -->
+    <div class="dropdown-sub">
+      <a href="#academica">Produção Acadêmica e Jurídica ▸</a>
+      <div class="dropdown-sub-content">
+        <a href="#">Artigos científicos</a>
+        <a href="#">Práticas processuais civis</a>
+        <a href="#">Processos administrativos</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+</body>
+</html>

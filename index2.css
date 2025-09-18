@@ -1,0 +1,794 @@
+/* Estilo padrão (desktop grande) */
+
+  section {
+    padding: 80px 20px;
+    border-bottom: 1px solid #eee;
+  }
+  section.anchor-offset {
+    scroll-margin-top: 100px; /* espaço do header fixo */
+  }
+body {
+ font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+}
+
+/* Tablets e telas médias (até 1024px) */
+@media screen and (max-width: 1024px) {
+  body {
+    font-size: 17px;
+  }
+  .menu-desktop { display: none; }
+  .menu-mobile { display: block; }
+  
+}
+
+/* Celulares grandes (até 768px) */
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .capa img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;   /* <-- centraliza os cards */
+    justify-content: center;
+  }
+
+  .card {
+    max-width: 90%;   /* para não ocupar 100% da largura */
+    text-align: center;
+  }
+}
+
+/* Celulares pequenos (até 480px) */
+@media screen and (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .conteudo h1 {
+    font-size: 22px;
+  }
+  .conteudo p {
+    font-size: 14px;
+  }
+  .btn {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
+body{
+    background-color: #ffffff;
+}
+
+.header {
+  position: fixed;   /* fixa no topo */
+  top: 0;
+  left: 0;
+  width: 100%;       /* ocupa toda a largura */
+  z-index: 1000;     /* fica por cima dos outros elementos */
+  background: #fff;  /* fundo branco para não ficar transparente */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* sombra leve para destacar */
+
+
+    background-color:rgb(214, 148, 6); /* Verde */
+    color: rgb(36, 8, 77);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* Container do header */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.aa{
+    padding-right: 70px;
+}
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    height: 45px;
+    width: 160px;
+    padding-left: 25px;
+
+}
+.logo span {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Menu desktop */
+.menu-desktop {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+     padding-right: 40px;
+    
+}
+.menu-desktop a {
+    color: white;
+    text-decoration: none;
+    padding-right: 7px;
+    padding-left: 7px;
+    font-weight: 350;
+    transition: color 0.3s;
+    font-family: 'Segoe UI', sans-serif;
+     transition: 0.3s;
+    
+}
+.menu-desktop a:hover {
+    color: #d9ecf4; /* Amarelo */
+    font-weight: 450;
+    border-bottom: 1px solid rgb(234, 236, 237);
+    background-color:rgb(214, 148, 6); 
+    transform: scale(1.05);
+}
+
+/* Botão destaque */
+.btn-participe {
+    
+    color: rgb(15, 77, 3);
+    padding: 8px 16px;
+    border-radius: 20px;
+    
+    font-weight: bold;
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+     transition: 0.3s;
+    display: inline-block;
+    font-weight: 350;
+}
+
+.btn-participe:hover {
+    background-color: rgb(214, 148, 6);  /* Verde mais escuro */
+    transform: scale(1.05);
+}
+
+
+
+
+/* Pesquisa */
+.barra-pesquisa {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  background-color: #f9f9f9;
+  padding: 0 5px;
+  flex-shrink: 0;
+}
+
+.barra-pesquisa input {
+  border: none;
+  padding: 6px 10px;
+  font-size: 14px;
+  width: 150px;
+  outline: none;
+  background: transparent;
+}
+
+.barra-pesquisa button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+  font-size: 16px;
+}
+
+
+/* Ícone menu mobile */
+.menu-icon {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ............................Menu mobile (oculto por padrão) */
+.menu-mobile {
+    display: none;
+    flex-direction: column;
+    /* Degradê laranja suave */
+    background:rgb(16, 6, 51); 
+    padding: 20px;
+    color: white;
+    min-height: 100vh; /* ocupa a tela toda em altura */
+    box-shadow: 0 4px 15px rgba(78, 78, 78, 0.2); /* sombra bonita */
+}
+
+.menu-mobile a {
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.menu-mobile a:hover {
+    color: #fff;
+    background-color: rgba(0,0,0,0.15); /* contraste no hover */
+    transform: scale(1.05);
+    border-radius: 8px;
+}
+
+.menu-mobile.active {
+    display: flex;
+}
+
+.menu-mobile .barra-pesquisa {
+    margin-top: 10px;
+    background: white;
+
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .menu-desktop {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .logo img {
+    height: 40px;
+    width: 110px;
+    padding-left: 3px;
+
+      }
+.barra-pesquisa input {
+  border: none;
+  padding: 6px 10px;
+  font-size: 14px;
+  height:25px ;
+  outline: none;
+  background: transparent;
+  
+}  }/* ===== Estilo base para todos os dropdowns ===== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  cursor: pointer;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  display: block;
+  color: black;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dropbtn:hover {
+  background-color: #f5f5f5; /* cinza claro */
+  color: rgb(214, 148, 6);   /* laranja */
+  transform: translateY(-2px);
+}
+
+/* ===== Conteúdo do dropdown ===== */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 220px;
+  border-radius: 3px;
+  padding: 8px 0;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  z-index: 1000;
+
+  /* animação */
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Mostrar dropdown */
+.dropdown:hover .dropdown-content {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Links internos */
+.dropdown-content a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: black;
+  border-radius: 3px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #f9f3eb; /* cinza claro */
+  color: rgb(214, 148, 6);   /* laranja */
+}
+
+/* ===== Submenus ===== */
+.dropdown-sub {
+  position: relative;
+}
+
+.dropdown-sub-content {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: #fff;
+  min-width: 220px;
+  border-radius: 8px;
+  padding: 8px 0;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+
+  /* animação */
+  opacity: 0;
+  transform: translateX(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Mostrar submenu */
+.dropdown-sub:hover .dropdown-sub-content {
+  display: block;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.dropdown-sub-content a {
+  padding: 12px 16px;
+  text-decoration: none;
+  color: black;
+  display: block;
+  border-radius: 3px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-sub-content a:hover {
+  background-color: #f9f3eb; /* cinza claro */
+  color: rgb(214, 148, 6);   /* laranja */
+}
+
+
+
+/* ....................................================== NOTÍCIAS ================== */
+.noticias-tabs {
+  padding: 60px 20px;
+  background: #f8f9fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.noticias-tabs h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  
+  color: #190f3b;
+  font-weight: 700;
+}
+.noticias-tabs .container1 .titulo {
+background-color: rgb(232, 237, 243);
+border: 2px solid rgb(253, 254, 255);
+}
+
+/* Abas */
+.tabs {
+  display: flex;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #d69406; /* cor de fundo da barra */
+  border: 1px solid white;
+  
+}
+
+/* Cada aba */
+.tab-link {
+  flex: 1; /* cada aba ocupa espaço igual */
+  text-align: center;
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+  color: #12073b; /* texto branco */
+  background-color: #d8dbe8; /* cor padrão */
+  border: none;
+  outline: none;
+  transition: background 0.3s ease;
+    border: 1px solid #e7e7eb;
+}
+
+/* Aba ativa */
+.tab-link.active {
+  background-color: #0a0b27; /* cor diferente para a aba selecionada */
+  color: #fff;
+  border-bottom: 3px solid #b57905;}
+
+
+/* Hover */
+.tab-link:hover {
+  background-color: #b57905;
+}
+
+/* Conteúdo */
+.tab-content {
+  display: none;
+}
+.tab-content.active {
+  display: block;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Cards */
+.noticiaas-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.noticiaa-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noticiaa-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.noticiaa-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.noticiaa-content {
+  padding: 20px;
+}
+
+.noticiaa-content h3 {
+  color: #190f3b;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.noticiaa-content .data {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.noticiaa-content p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.btn-lermais {
+  font-size: 0.9rem;
+     margin: 16px; 
+  display: inline-block; 
+  background: #0e093a; 
+  color: #fff; 
+  padding: 8px 12px; 
+  border-radius: 6px; 
+  text-decoration: none; 
+  text-align: center;
+}
+.btn-lermais:hover {
+  background: #c78b07;
+}
+
+
+
+
+
+
+/* tabs bar: preenche largura, sem espaços entre botões ..........................curso */
+.cursos-tabs {
+    padding: 60px 20px;
+  background: #f8f9fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+.cursos-tabs .container1 .titulo1 {
+background-color: rgb(232, 237, 243);
+border: 2px solid rgb(253, 254, 255);
+text-align: center;
+}
+/* separador leve (opcional) */
+.tab-link:not(:last-child) {
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+/* tab contents */
+.tab-content { 
+  display: none; 
+  padding: 24px 0; 
+}
+.tab-content.active { 
+  display: block; 
+}
+
+/* cards grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* card básico */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.card img { 
+  display: block;         /* transforma a imagem em bloco */
+  margin: 0 auto;         /* centraliza horizontalmente */
+  max-width: 100%;        /* impede que ultrapasse os limites */
+  height: auto;           /* mantém a proporção original */
+  object-fit: cover;      /* corta a imagem se necessário */
+}
+
+.card .btn-lermais { 
+  margin: 16px; 
+  display: inline-block; 
+  background: #0e093a; 
+  color: #fff; 
+  padding: 8px 12px; 
+  border-radius: 6px; 
+  text-decoration: none; 
+  text-align: center;
+
+}.card .btn-lermais:hover{ 
+  background: #c78b07;
+  color: #fff; 
+
+  text-align: center;
+}
+
+
+/* ----------- RESPONSIVIDADE ----------- */
+
+/* tablets até 768px */
+@media (max-width: 768px) {
+  .tabs { flex-direction: row; }
+  .tab-link { 
+    padding: 10px 6px; 
+    font-size: 0.95rem; 
+  }
+  .card img { height: 140px; }
+}
+
+/* telefones médios até 480px */
+@media (max-width: 480px) {
+  .tabs {
+    flex-direction: column; /* abas em coluna */
+  }
+  .tab-link {
+    font-size: 0.9rem;
+    padding: 10px;
+    border-right: none; /* sem bordas laterais */
+    border-bottom: 1px solid rgba(255,255,255,0.15); /* separador em baixo */
+  }
+  .cards-grid {
+    grid-template-columns: 1fr; /* 1 card por linha */
+  }
+  .card img { height: 130px; }
+}
+
+/* telefones muito pequenos até 360px */
+@media (max-width: 360px) {
+  .tab-link {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+  .card img { height: 120px; }
+}
+
+
+
+
+
+
+        /* =====------------------.................................-.......rodape ===== */ 
+    .footer {
+    background: #190f3b;
+    color: #ffffff;
+    padding: 50px 20px 20px;
+   
+   font-family: 'Segoe UI', sans-serif;
+    animation: fadeIn 1.2s ease-in-out;
+  }
+
+  .footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+  }
+
+  .footer-col h3, .footer-col h4 {
+    color:  #c78b07;
+    margin-bottom: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer-col h4 i {
+    color: #d9d5d0;
+    font-size: 1.1rem;
+      text-align: center;
+  }
+
+  .footer-col p, 
+  .footer-col ul li {
+    font-size: 0.95rem;
+    margin: 5px 0;
+    line-height: 1.6;
+  }
+
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-col ul li::before {
+    content: "• ";
+    color: #d69406;
+  }
+
+  .footer-col a {
+    color:#d69406;
+    text-decoration: none;
+    
+  }
+
+  .footer-col a:hover {
+    text-decoration: underline;
+  }
+
+  /* Ícones sociais */
+  .social-icons {
+    margin-top: 15px;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 1.3rem;
+     color: #ffffff;
+    
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+
+  .social-icons a:hover {
+    transform: scale(1.2);
+   color: #d69406;
+  }
+
+  .footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #cccccc;
+  }
+
+  /* Animação de entrada */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+/* Responsividade */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 15px 15px;
+    text-align: center;
+  }
+
+  .footer-col h3,
+  .footer-col h4 {
+    justify-content: center;  /* centraliza o ícone e o texto */
+    text-align: center;       /* garante alinhamento */
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .social-icons a {
+    margin: 0 8px;
+  }
+}
+
+  
+/* Telemóveis (todos os tamanhos) */
+
+/* Tablets médios — até 62rem (≈ 992px) */
+@media (max-width: 62rem) {
+  /* reduz a raiz para 93.75% → 1rem ≈ 15px */
+  html { font-size: 93.75%; }
+  /* ajustes finos de títulos (opcional porque rem usa html) */
+  h1 { font-size: 2rem; }   /* ~30px */
+  h2 { font-size: 1.75rem; }/* ~26px */
+  h3 { font-size: 1.25rem; }/* ~19px */
+  h4 { font-size: 1rem; }   /* ~15px */
+}
+
+/* Telemóveis grandes — até 48rem (≈ 768px) */
+@media (max-width: 48rem) {
+  /* reduz a raiz para 87.5% → 1rem ≈ 14px */
+  html { font-size: 87.5%; }
+  h1 { font-size: 1.75rem; } /* ~24.5px */
+  h2 { font-size: 1.5rem; }  /* ~21px */
+  h3 { font-size: 1.125rem;} /* ~15.8px */
+  h4 { font-size: 0.9375rem;}/* ~13.1px */
+  p  { font-size: 0.9375rem;}/* ~13.1px */
+}
+
+/* Telemóveis pequenos — até 36rem (≈ 576px) */
+@media (max-width: 36rem) {
+  /* reduz a raiz para 81.25% → 1rem ≈ 13px */
+  html { font-size: 81.25%; }
+  h1 { font-size: 1.5rem; }   /* ~19.5px */
+  h2 { font-size: 1.25rem; }  /* ~16.25px */
+  h3 { font-size: 1rem; }     /* ~13px */
+  h4 { font-size: 0.875rem; } /* ~11.4px */
+  p  { font-size: 0.875rem; } /* ~11.4px */
+
+  /* empilha cards em telas pequenas */
+
+}
+
+/* =============================== */
+/* UTILIDADES (opcional) */
+/* =============================== */
+.small { font-size: 0.875rem; } /* use para legendas */
+.lead  { font-size: 1.125rem; }  /* use para parágrafo de destaque */
